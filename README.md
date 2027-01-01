@@ -6,6 +6,12 @@ that gives every herb, ore and fishing pool its own color.
 This repository holds no source code. It exists so bug reports and suggestions
 have one place to live.
 
+## Install
+
+Get the addon from [CurseForge](https://www.curseforge.com/projects/1925622), or unzip it into
+`World of Warcraft/_retail_/Interface/AddOns/` (`_forever_` for WoW Forever) so the folder is `AddOns/NodeHues`.
+Then restart the game.
+
 ## Using it
 
 - Walk up to an herb or ore and it gets a glowing ring in its color, with its name above it.
