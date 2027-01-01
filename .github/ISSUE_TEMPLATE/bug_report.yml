@@ -1,0 +1,61 @@
+name: Bug report
+description: Something is wrong or broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+      description: Shown in the AddOns list on the character-select screen.
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game?
+      options:
+        - "Retail"
+        - "WoW Forever"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the problem?
+      options:
+        - "Ring on a nearby node"
+        - "Minimap"
+        - "World map"
+        - "Fishing pools"
+        - "Color key or options (/nh)"
+        - "Something else"
+  - type: input
+    id: node
+    attributes:
+      label: Zone and node name
+      description: For example "Eversong Woods, Lush Argentleaf". The exact name helps if a node is missing or has the wrong color.
+  - type: input
+    id: addons
+    attributes:
+      label: Other map, minimap, nameplate or gathering addons
+      description: For example GatherMate2, Platynator or Plater.
+  - type: input
+    id: language
+    attributes:
+      label: Game language, if not English
+  - type: textarea
+    id: error
+    attributes:
+      label: Lua error text
+      description: If there was an error popup, paste it here.
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
